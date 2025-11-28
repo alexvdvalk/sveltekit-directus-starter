@@ -3,6 +3,7 @@
 	"private": true,
 	"version": "0.0.1",
 	"type": "module",
+	"description": "A starter template for building full-stack applications with SvelteKit and Directus",
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
