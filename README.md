@@ -50,13 +50,6 @@ npx degit https://github.com/alexvdvalk/sveltekit-directus-starter my-project
 cd my-project
 ```
 
-Or using git:
-
-```bash
-git clone <your-repo-url> my-project
-cd my-project
-```
-
 2. **Install dependencies**
 
 ```bash
@@ -68,7 +61,7 @@ npm install
 Create a `.env` file in the root directory:
 
 ```env
-DIRECTUS_SERVER=https://your-directus-instance.com
+PUBLIC_DIRECTUS_SERVER=https://your-directus-instance.com
 DIRECTUS_TOKEN=your-static-token
 ```
 
@@ -202,7 +195,7 @@ The Directus client is configured in `src/lib/directus/directus.ts`. It uses:
 
 Required environment variables:
 
-- `DIRECTUS_SERVER` - Your Directus instance URL
+- `PUBLIC_DIRECTUS_SERVER` - Your Directus instance URL
 - `DIRECTUS_TOKEN` - Static token for authentication
 
 ## 🚀 Deployment
