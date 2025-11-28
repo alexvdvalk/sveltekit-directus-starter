@@ -46,7 +46,7 @@ src/
 Using [degit](https://github.com/Rich-Harris/degit) (recommended for starter templates):
 
 ```bash
-npx degit <your-username>/sveltekit-directus-starter my-project
+npx degit https://github.com/alexvdvalk/sveltekit-directus-starter my-project
 cd my-project
 ```
 
