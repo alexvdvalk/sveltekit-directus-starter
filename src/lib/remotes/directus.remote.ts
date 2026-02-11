@@ -1,6 +1,6 @@
 import { query } from "$app/server";
-import getDirectus from "$lib/directus/directus";
 import { readUsers } from "@directus/sdk";
+import getDirectus from "$lib/server/directus/directus";
 
 
 

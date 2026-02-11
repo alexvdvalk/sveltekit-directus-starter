@@ -2,6 +2,11 @@
 
 A modern, type-safe boilerplate for building full-stack applications with [SvelteKit](https://kit.svelte.dev/) and [Directus](https://directus.io/). This starter template features automatic type generation, remote functions pattern, async Svelte 5 components, and Tailwind CSS v4.
 
+# Update 11 Feb 2026
+
+- Moved Directus client to $lib/server to comply with SvelteKit best practice
+- Updated dependencies
+
 ## ✨ Features
 
 - 🚀 **SvelteKit 2** - Modern full-stack framework
